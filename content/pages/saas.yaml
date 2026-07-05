@@ -1,0 +1,138 @@
+# Use case: SaaS product launch page with pricing
+slug: saas
+title: Ledgerly — Bookkeeping that closes itself
+description: Automated bookkeeping for freelancers and small teams. Connect your bank, get investor-ready books.
+brand:
+  name: Ledgerly
+theme:
+  accent: "#0d9488"
+sections:
+  - type: nav
+    links:
+      - label: Features
+        href: "#features"
+      - label: Pricing
+        href: "#pricing"
+      - label: FAQ
+        href: "#faq"
+    cta:
+      label: Start free
+      href: "#pricing"
+
+  - type: hero
+    badge: "New: automatic VAT reports"
+    headline: Bookkeeping that closes itself
+    subheadline: Connect your bank and Ledgerly categorizes, reconciles, and closes your books every month — no spreadsheets, no accountant backlog.
+    cta:
+      label: Start 14-day free trial
+      href: "#pricing"
+    secondaryCta:
+      label: See how it works
+      href: "#features"
+    bullets:
+      - No credit card required
+      - Set up in 5 minutes
+      - GDPR compliant
+
+  - type: features
+    heading: Everything your accountant nags you about, automated
+    subheading: Built for freelancers and teams under 20 people.
+    items:
+      - icon: "🏦"
+        title: Bank sync
+        text: Connects to 2,000+ banks. Transactions land categorized, not as a to-do pile.
+      - icon: "🧾"
+        title: Receipt matching
+        text: Forward receipts by email or snap a photo — matched to transactions automatically.
+      - icon: "📊"
+        title: Live P&L
+        text: Profit, runway, and tax set-asides on one dashboard, always current.
+      - icon: "🧮"
+        title: VAT & sales tax
+        text: Quarterly reports generated and pre-filled for your jurisdiction.
+      - icon: "🔁"
+        title: Recurring detection
+        text: Subscriptions and invoices recognized and forecast into your cash flow.
+      - icon: "🔐"
+        title: Accountant access
+        text: Give your tax advisor read-only access at year end. They'll thank you.
+
+  - type: testimonials
+    heading: Loved by people who hate bookkeeping
+    items:
+      - quote: Closed my 2025 books in an afternoon. Previous years took weeks.
+        name: Mara T.
+        role: Freelance designer
+      - quote: Our accountant's bill dropped 60% because everything arrives reconciled.
+        name: Jonas K.
+        role: Founder, 8-person agency
+      - quote: The VAT export alone pays for the subscription.
+        name: Priya S.
+        role: Independent consultant
+
+  - type: pricing
+    heading: Simple pricing
+    subheading: Every plan starts with a 14-day free trial.
+    plans:
+      - name: Solo
+        price: "$9"
+        period: "/month"
+        description: For freelancers and side projects.
+        features:
+          - 1 bank connection
+          - Receipt matching
+          - Live P&L
+        cta:
+          label: Start free
+          href: "#"
+      - name: Business
+        price: "$29"
+        period: "/month"
+        description: For small teams that invoice clients.
+        highlight: true
+        features:
+          - Unlimited bank connections
+          - VAT / sales tax reports
+          - Invoicing & payment links
+          - Accountant seat included
+        cta:
+          label: Start free
+          href: "#"
+      - name: Firm
+        price: "$79"
+        period: "/month"
+        description: For advisors managing multiple clients.
+        features:
+          - Everything in Business
+          - Multi-client dashboard
+          - API access
+          - Priority support
+        cta:
+          label: Talk to us
+          href: "#"
+
+  - type: faq
+    heading: Frequently asked questions
+    items:
+      - q: Is my banking data safe?
+        a: Connections are read-only via regulated open-banking providers. We never store credentials.
+      - q: Can I import last year's books?
+        a: Yes — CSV import plus native migration from QuickBooks and Xero.
+      - q: What happens after the trial?
+        a: Pick a plan or export everything. Your data is never held hostage.
+
+  - type: cta
+    heading: Close this month's books today
+    text: Join 4,000+ businesses that stopped dreading month-end.
+    cta:
+      label: Start 14-day free trial
+      href: "#pricing"
+
+  - type: footer
+    links:
+      - label: Terms
+        href: "#"
+      - label: Privacy
+        href: "#"
+      - label: Contact
+        href: "#"

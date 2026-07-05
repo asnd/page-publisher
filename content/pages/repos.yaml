@@ -1,0 +1,103 @@
+# Test page: public GitHub repositories of github.com/asnd (data fetched 2026-07-05)
+slug: repos
+title: asnd — Open source on GitHub
+description: Public repositories by asnd — network automation, VMware operations, and AI tooling.
+brand:
+  name: asnd
+theme:
+  accent: "#3fb950"
+  dark: true
+sections:
+  - type: hero
+    badge: "⚡ github.com/asnd"
+    headline: Network automation, ops & AI tooling
+    subheadline: 20 public repositories spanning NSX-T testing, BGP looking glasses, MCP servers, and Raspberry Pi network monitoring.
+    cta:
+      label: View GitHub profile
+      href: https://github.com/asnd
+    meta:
+      - "🐍 Mostly Python"
+      - "📅 On GitHub since 2014"
+      - "🔭 Networking · VMware · AI ops"
+
+  - type: stats
+    items:
+      - value: "20"
+        label: public repos
+      - value: "7+"
+        label: Python projects
+      - value: "2"
+        label: looking glasses
+      - value: "12 yrs"
+        label: on GitHub
+
+  - type: features
+    heading: Active projects
+    subheading: The current focus — network test automation, observability, and AI-assisted operations.
+    columns: 2
+    items:
+      - icon: "🤖"
+        title: nsxt-robot
+        text: NSX-T 4.x Robot Framework test suite — Policy API lifecycle tests for T1, BGP/BFD, NAT, and L4 LB.
+        href: https://github.com/asnd/nsxt-robot
+        meta: RobotFramework · updated Jul 2026
+      - icon: "🧪"
+        title: containerlab
+        text: Containerlab topology definitions for network labs (cEOS-lab).
+        href: https://github.com/asnd/containerlab
+        meta: Updated Jul 2026
+      - icon: "📡"
+        title: bbprobe
+        text: Single-shot agentless network-probe CLI wrapping Prometheus blackbox_exporter.
+        href: https://github.com/asnd/bbprobe
+        meta: Python · updated Jul 2026
+      - icon: "🔌"
+        title: ariaops-mcp
+        text: Read-only MCP server for VMware Aria Operations (on-prem).
+        href: https://github.com/asnd/ariaops-mcp
+        meta: Python · ★ 1 · updated Jun 2026
+      - icon: "🛡️"
+        title: sec100
+        text: 3GPP network security research toolkit.
+        href: https://github.com/asnd/sec100
+        meta: Python · updated Jun 2026
+      - icon: "📶"
+        title: rpi-macwatcher
+        text: WiFi device monitor for Raspberry Pi — logs MAC join/leave events to syslog and TinyFlux, active and passive modes.
+        href: https://github.com/asnd/rpi-macwatcher
+        meta: Python · updated May 2026
+      - icon: "🧠"
+        title: vmware-ai-ops-agent
+        text: VMware AI Ops Agent.
+        href: https://github.com/asnd/vmware-ai-ops-agent
+        meta: Python · ★ 1 · updated May 2026
+      - icon: "📚"
+        title: entrag
+        text: Enterprise RAG system prototype.
+        href: https://github.com/asnd/entrag
+        meta: Python · updated May 2026
+      - icon: "🔭"
+        title: network-lg
+        text: Multivendor network looking glass.
+        href: https://github.com/asnd/network-lg
+        meta: TypeScript · updated May 2026
+      - icon: "🌐"
+        title: bgp-looking-glass
+        text: BGP Looking Glass API.
+        href: https://github.com/asnd/bgp-looking-glass
+        meta: Python · updated Feb 2026
+
+  - type: cta
+    heading: More on GitHub
+    text: Plus earlier experiments — Dart reminders app, GitHub Actions playgrounds, and network utilities going back to 2014.
+    cta:
+      label: github.com/asnd →
+      href: https://github.com/asnd
+
+  - type: footer
+    note: Generated with page-publisher
+    links:
+      - label: GitHub
+        href: https://github.com/asnd
+      - label: Source
+        href: https://github.com/asnd/page-publisher

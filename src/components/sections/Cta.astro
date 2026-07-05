@@ -1,0 +1,38 @@
+---
+import EmailForm from '../EmailForm.astro';
+
+interface Props {
+  section: {
+    heading: string;
+    text?: string;
+    cta?: { label: string; href: string };
+    form?: { action?: string; placeholder?: string; buttonLabel?: string; note?: string };
+  };
+}
+
+const { section } = Astro.props;
+---
+
+<section class="px-6 py-20 md:py-24">
+  <div class="mx-auto max-w-4xl rounded-2xl border border-(--border) bg-(--card) px-6 py-14 text-center md:px-14">
+    <h2 class="text-3xl font-bold tracking-tight text-balance md:text-4xl">{section.heading}</h2>
+    {section.text && <p class="mx-auto mt-4 max-w-xl text-lg text-(--muted)">{section.text}</p>}
+    {
+      section.cta && (
+        <a
+          href={section.cta.href}
+          class="mt-8 inline-block rounded-lg bg-(--accent) px-8 py-3.5 font-semibold text-(--accent-fg) transition hover:opacity-90"
+        >
+          {section.cta.label}
+        </a>
+      )
+    }
+    {
+      section.form && (
+        <div class="mt-8">
+          <EmailForm form={section.form} />
+        </div>
+      )
+    }
+  </div>
+</section>

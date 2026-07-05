@@ -1,0 +1,35 @@
+---
+interface Props {
+  section: {
+    heading?: string;
+    items: Array<{ quote: string; name: string; role?: string }>;
+  };
+}
+
+const { section } = Astro.props;
+---
+
+<section class="px-6 py-20 md:py-24">
+  <div class="mx-auto max-w-6xl">
+    {
+      section.heading && (
+        <h2 class="mb-14 text-center text-3xl font-bold tracking-tight md:text-4xl">
+          {section.heading}
+        </h2>
+      )
+    }
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+      {
+        section.items.map((item) => (
+          <figure class="rounded-xl border border-(--border) bg-(--card) p-6">
+            <blockquote class="text-(--fg)">“{item.quote}”</blockquote>
+            <figcaption class="mt-4 text-sm">
+              <span class="font-semibold">{item.name}</span>
+              {item.role && <span class="text-(--muted)"> — {item.role}</span>}
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+  </div>
+</section>

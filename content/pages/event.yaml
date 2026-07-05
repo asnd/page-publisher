@@ -1,0 +1,114 @@
+# Use case: event / conference page with agenda and RSVP
+slug: event
+title: ShipItCon 2026 — The one-day conference for indie builders
+description: October 17, 2026 · Lisbon. Talks, workshops, and demos from indie hackers who ship.
+brand:
+  name: ShipItCon
+theme:
+  accent: "#2563eb"
+  dark: true
+sections:
+  - type: hero
+    badge: "🎟️ Early-bird tickets until August 31"
+    headline: ShipItCon 2026
+    subheadline: The one-day conference for indie builders who'd rather ship than pitch.
+    meta:
+      - "📅 October 17, 2026"
+      - "📍 LX Factory, Lisbon"
+      - "👥 300 seats"
+    cta:
+      label: Get early-bird ticket — €89
+      href: "#tickets"
+    secondaryCta:
+      label: View agenda
+      href: "#agenda"
+
+  - type: stats
+    items:
+      - value: "12"
+        label: talks & demos
+      - value: "4"
+        label: hands-on workshops
+      - value: "300"
+        label: builders
+      - value: "1"
+        label: rooftop afterparty
+
+  - type: steps
+    heading: Agenda
+    subheading: Single track. No panels. No sponsors on stage.
+    items:
+      - label: "9:00"
+        title: Doors & coffee
+        text: Badge pickup, pastel de nata, and hallway track.
+      - label: "10:00"
+        title: "Keynote: From side project to salary"
+        text: How three builders replaced their income in 18 months — with real numbers.
+      - label: "12:30"
+        title: Workshops block
+        text: "Pick one: pricing psychology, SEO for engineers, cold-start marketing, or AI-assisted shipping."
+      - label: "15:00"
+        title: Live teardowns
+        text: Audience products reviewed on stage by growth and design experts.
+      - label: "18:00"
+        title: Rooftop afterparty
+        text: Sunset over the Tejo, demos optional, business cards discouraged.
+
+  - type: pricing
+    heading: Tickets
+    plans:
+      - name: Early bird
+        price: "€89"
+        description: Until August 31. Full access, lunch included.
+        highlight: true
+        features:
+          - All talks & workshops
+          - Lunch + coffee all day
+          - Afterparty entry
+        cta:
+          label: Buy early bird
+          href: "#"
+      - name: Regular
+        price: "€139"
+        description: From September 1, while seats last.
+        features:
+          - All talks & workshops
+          - Lunch + coffee all day
+          - Afterparty entry
+        cta:
+          label: Buy regular
+          href: "#"
+      - name: Team (×4)
+        price: "€299"
+        description: Bring the whole team, save 15%.
+        features:
+          - 4 tickets, transferable
+          - Reserved table
+          - Team photo you'll never print
+        cta:
+          label: Buy team pack
+          href: "#"
+
+  - type: faq
+    heading: Good to know
+    items:
+      - q: Are talks recorded?
+        a: Yes — recordings go to all ticket holders two weeks after the event.
+      - q: Refund policy?
+        a: Full refund until September 30, or transfer your ticket anytime.
+      - q: Is the venue accessible?
+        a: Yes, step-free access throughout. Email us for specific needs.
+
+  - type: cta
+    heading: 300 seats. Last year sold out in 9 days.
+    cta:
+      label: Get your ticket
+      href: "#tickets"
+
+  - type: footer
+    note: ShipItCon
+    links:
+      - label: Code of conduct
+        href: "#"
+      - label: 2025 recordings
+        href: "#"

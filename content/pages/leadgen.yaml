@@ -1,0 +1,74 @@
+# Use case: lead-generation page (service business / consulting)
+slug: leadgen
+title: Brightpath Studio — Websites that win local customers
+description: We design and launch high-converting websites for local businesses in 14 days. Get a free homepage audit.
+brand:
+  name: Brightpath Studio
+theme:
+  accent: "#ea580c"
+sections:
+  - type: hero
+    badge: "Free homepage audit — 3 spots left this week"
+    headline: Websites that win local customers
+    subheadline: We design, write, and launch a conversion-focused website for your business in 14 days — or you don't pay.
+    form:
+      placeholder: Your work email
+      buttonLabel: Get my free audit
+      note: We reply within one business day with a 5-minute video review of your current site.
+      # action: https://submit-form.com/YOUR_FORM_ID
+
+  - type: steps
+    heading: How it works
+    items:
+      - title: Free audit call
+        text: 20 minutes. We review your current site and where customers drop off.
+      - title: Design & copy sprint
+        text: One focused week — you see the full design before paying anything.
+      - title: Launch in 14 days
+        text: We handle domain, hosting, and analytics. You get the keys and a training video.
+
+  - type: features
+    heading: Why local businesses choose us
+    columns: 2
+    items:
+      - icon: "📈"
+        title: Built to convert, not to impress designers
+        text: Every page has one job — turning visitors into calls, bookings, or walk-ins.
+      - icon: "📱"
+        title: Fast on the phones your customers use
+        text: Sub-second loads on mobile, where 70% of local searches happen.
+      - icon: "🗺️"
+        title: Found on Google Maps
+        text: Local SEO setup included — profile, reviews strategy, and on-page basics.
+      - icon: "🛠️"
+        title: No retainer hostage-taking
+        text: You own the site, the domain, and the content. Leave anytime, take everything.
+
+  - type: testimonials
+    heading: Results our clients see
+    items:
+      - quote: Calls from the website tripled in the first month.
+        name: Elena R.
+        role: Dental practice, Austin
+      - quote: We booked out four weekends straight after launch.
+        name: Marcus D.
+        role: Landscaping company
+      - quote: First agency that talked revenue, not pixels.
+        name: Sofia L.
+        role: Boutique gym owner
+
+  - type: cta
+    heading: Get your free homepage audit
+    text: A 5-minute video review of your site, no strings attached.
+    form:
+      placeholder: Your work email
+      buttonLabel: Request audit
+      # action: https://submit-form.com/YOUR_FORM_ID
+
+  - type: footer
+    note: Brightpath Studio LLC
+    links:
+      - label: Portfolio
+        href: "#"
+      - label: Privacy
+        href: "#"

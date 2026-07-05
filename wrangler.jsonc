@@ -1,0 +1,9 @@
+// Cloudflare Workers Static Assets deployment (assets-only, no Worker script).
+// Deploy: npm run deploy:cloudflare  (requires `npx wrangler login` once)
+{
+  "name": "page-publisher",
+  "compatibility_date": "2026-07-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}

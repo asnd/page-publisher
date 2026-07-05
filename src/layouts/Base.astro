@@ -1,0 +1,42 @@
+---
+import '../styles/global.css';
+import type { PageConfig } from '../lib/pages';
+
+interface Props {
+  page: PageConfig;
+}
+
+const { page } = Astro.props;
+const theme = page.theme ?? {};
+
+// Dark pages flip the semantic palette; accent comes straight from config.
+const vars = [
+  theme.accent ? `--accent: ${theme.accent}` : null,
+  theme.accentFg ? `--accent-fg: ${theme.accentFg}` : null,
+  ...(theme.dark
+    ? [
+        '--bg: #0b1120',
+        '--fg: #f1f5f9',
+        '--muted: #94a3b8',
+        '--card: #131c31',
+        '--border: #1e293b',
+      ]
+    : []),
+]
+  .filter(Boolean)
+  .join('; ');
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{page.title}</title>
+    {page.description && <meta name="description" content={page.description} />}
+    <meta property="og:title" content={page.title} />
+    {page.description && <meta property="og:description" content={page.description} />}
+  </head>
+  <body class="bg-(--bg) text-(--fg) antialiased" style={vars}>
+    <slot />
+  </body>
+</html>

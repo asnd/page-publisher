@@ -1,0 +1,22 @@
+---
+interface Props {
+  section: {
+    items: Array<{ value: string; label: string }>;
+  };
+}
+
+const { section } = Astro.props;
+---
+
+<section class="px-6 py-14">
+  <div class="mx-auto grid max-w-4xl grid-cols-2 gap-8 text-center md:grid-cols-4">
+    {
+      section.items.map((item) => (
+        <div>
+          <div class="text-3xl font-extrabold text-(--accent) md:text-4xl">{item.value}</div>
+          <div class="mt-1 text-sm text-(--muted)">{item.label}</div>
+        </div>
+      ))
+    }
+  </div>
+</section>

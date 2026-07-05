@@ -1,0 +1,52 @@
+---
+interface Props {
+  section: {
+    heading?: string;
+    subheading?: string;
+    columns?: number; // 2 or 3 (default 3)
+    items: Array<{ icon?: string; title: string; text?: string; href?: string; meta?: string }>;
+  };
+}
+
+const { section } = Astro.props;
+const cols = section.columns === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3';
+---
+
+<section class="px-6 py-20 md:py-24">
+  <div class="mx-auto max-w-6xl">
+    {
+      (section.heading || section.subheading) && (
+        <div class="mx-auto mb-14 max-w-2xl text-center">
+          {section.heading && (
+            <h2 class="text-3xl font-bold tracking-tight md:text-4xl">{section.heading}</h2>
+          )}
+          {section.subheading && <p class="mt-4 text-lg text-(--muted)">{section.subheading}</p>}
+        </div>
+      )
+    }
+    <div class={`grid grid-cols-1 gap-6 ${cols}`}>
+      {
+        section.items.map((item) => {
+          const Card = item.href ? 'a' : 'div';
+          return (
+            <Card
+              href={item.href}
+              class={`rounded-xl border border-(--border) bg-(--card) p-6 ${
+                item.href ? 'transition hover:border-(--accent)' : ''
+              }`}
+            >
+              {item.icon && (
+                <div class="mb-4 flex size-11 items-center justify-center rounded-lg bg-(--accent) text-xl">
+                  {item.icon}
+                </div>
+              )}
+              <h3 class="text-lg font-semibold">{item.title}</h3>
+              {item.text && <p class="mt-2 text-(--muted)">{item.text}</p>}
+              {item.meta && <p class="mt-3 text-xs font-medium text-(--muted)">{item.meta}</p>}
+            </Card>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>

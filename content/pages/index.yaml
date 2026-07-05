@@ -1,0 +1,65 @@
+# Use case: waitlist / coming-soon page (served at site root)
+slug: index
+title: Nimbus — Your inbox, on autopilot
+description: Join the waitlist for Nimbus, the AI email assistant that drafts, sorts, and schedules for you.
+brand:
+  name: Nimbus
+theme:
+  accent: "#7c3aed"
+  dark: true
+sections:
+  - type: hero
+    badge: "🚀 Launching Q4 2026"
+    headline: Your inbox, on autopilot
+    subheadline: Nimbus drafts replies, files noise, and schedules meetings before you've had coffee. Be first in line.
+    form:
+      placeholder: you@example.com
+      buttonLabel: Join the waitlist
+      note: No spam. One email when we launch.
+      # action: https://submit-form.com/YOUR_FORM_ID
+    bullets:
+      - Free during beta
+      - Works with Gmail & Outlook
+      - Cancel anytime
+
+  - type: stats
+    items:
+      - value: "2,400+"
+        label: on the waitlist
+      - value: "35 hrs"
+        label: saved per month
+      - value: "12 sec"
+        label: average reply draft
+      - value: "100%"
+        label: your voice, not a bot's
+
+  - type: features
+    heading: What Nimbus does for you
+    items:
+      - icon: "✍️"
+        title: Drafts that sound like you
+        text: Learns your tone from past emails and writes replies you'd actually send.
+      - icon: "🗂️"
+        title: Zero-touch triage
+        text: Newsletters, receipts, and CCs get filed automatically. Only real mail reaches you.
+      - icon: "📅"
+        title: Scheduling without ping-pong
+        text: Nimbus reads availability and proposes times directly in the thread.
+
+  - type: faq
+    heading: Questions
+    items:
+      - q: When does Nimbus launch?
+        a: Public beta opens Q4 2026. Waitlist members get access in order of signup.
+      - q: Does Nimbus read all my email?
+        a: Processing happens per-message with your approval scopes; nothing is used to train shared models.
+      - q: What does it cost?
+        a: Free during beta. Paid plans land around $12/month afterwards — beta users keep a lifetime discount.
+
+  - type: footer
+    note: Made with ☕ in Berlin
+    links:
+      - label: Twitter
+        href: "#"
+      - label: Privacy
+        href: "#"

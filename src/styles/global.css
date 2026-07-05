@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Semantic theme variables — set per page in Base.astro from the page config.
+   Components reference them via Tailwind arbitrary values, e.g. bg-(--bg). */
+:root {
+  --bg: #ffffff;
+  --fg: #0f172a;
+  --muted: #64748b;
+  --card: #f8fafc;
+  --border: #e2e8f0;
+  --accent: #4f46e5;
+  --accent-fg: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,88 @@
+---
+import EmailForm from '../EmailForm.astro';
+
+interface Props {
+  section: {
+    badge?: string;
+    headline: string;
+    subheadline?: string;
+    cta?: { label: string; href: string };
+    secondaryCta?: { label: string; href: string };
+    form?: { action?: string; placeholder?: string; buttonLabel?: string; note?: string };
+    bullets?: string[];
+    meta?: string[]; // e.g. event date / location lines
+  };
+}
+
+const { section } = Astro.props;
+---
+
+<section class="px-6 py-20 text-center md:py-28">
+  <div class="mx-auto max-w-3xl">
+    {
+      section.badge && (
+        <span class="mb-6 inline-block rounded-full border border-(--border) bg-(--card) px-4 py-1.5 text-sm font-medium text-(--muted)">
+          {section.badge}
+        </span>
+      )
+    }
+    <h1 class="text-4xl font-extrabold tracking-tight text-balance md:text-6xl">
+      {section.headline}
+    </h1>
+    {
+      section.subheadline && (
+        <p class="mx-auto mt-6 max-w-2xl text-lg text-(--muted) md:text-xl">{section.subheadline}</p>
+      )
+    }
+    {
+      section.meta && (
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-(--muted)">
+          {section.meta.map((line) => (
+            <span>{line}</span>
+          ))}
+        </div>
+      )
+    }
+    {
+      (section.cta || section.secondaryCta) && (
+        <div class="mt-10 flex flex-wrap items-center justify-center gap-4">
+          {section.cta && (
+            <a
+              href={section.cta.href}
+              class="rounded-lg bg-(--accent) px-8 py-3.5 font-semibold text-(--accent-fg) transition hover:opacity-90"
+            >
+              {section.cta.label}
+            </a>
+          )}
+          {section.secondaryCta && (
+            <a
+              href={section.secondaryCta.href}
+              class="rounded-lg border border-(--border) px-8 py-3.5 font-semibold transition hover:bg-(--card)"
+            >
+              {section.secondaryCta.label}
+            </a>
+          )}
+        </div>
+      )
+    }
+    {
+      section.form && (
+        <div class="mt-10">
+          <EmailForm form={section.form} />
+        </div>
+      )
+    }
+    {
+      section.bullets && (
+        <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-(--muted)">
+          {section.bullets.map((item) => (
+            <li class="flex items-center gap-2">
+              <span class="font-bold text-(--accent)">✓</span>
+              {item}
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</section>

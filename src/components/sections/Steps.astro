@@ -1,0 +1,42 @@
+---
+// Numbered steps — "how it works", onboarding flow, or an event agenda.
+interface Props {
+  section: {
+    heading?: string;
+    subheading?: string;
+    items: Array<{ title: string; text?: string; label?: string }>;
+  };
+}
+
+const { section } = Astro.props;
+---
+
+<section class="px-6 py-20 md:py-24">
+  <div class="mx-auto max-w-3xl">
+    {
+      (section.heading || section.subheading) && (
+        <div class="mx-auto mb-14 max-w-2xl text-center">
+          {section.heading && (
+            <h2 class="text-3xl font-bold tracking-tight md:text-4xl">{section.heading}</h2>
+          )}
+          {section.subheading && <p class="mt-4 text-lg text-(--muted)">{section.subheading}</p>}
+        </div>
+      )
+    }
+    <ol class="space-y-8">
+      {
+        section.items.map((item, i) => (
+          <li class="flex gap-5">
+            <div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-(--accent) text-sm font-bold text-(--accent-fg)">
+              {item.label ?? i + 1}
+            </div>
+            <div>
+              <h3 class="pt-1.5 text-lg font-semibold">{item.title}</h3>
+              {item.text && <p class="mt-1 text-(--muted)">{item.text}</p>}
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>

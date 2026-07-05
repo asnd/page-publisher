@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadPages } from '../lib/pages';
+import Nav from '../components/sections/Nav.astro';
+import Hero from '../components/sections/Hero.astro';
+import Features from '../components/sections/Features.astro';
+import Steps from '../components/sections/Steps.astro';
+import Stats from '../components/sections/Stats.astro';
+import Pricing from '../components/sections/Pricing.astro';
+import Testimonials from '../components/sections/Testimonials.astro';
+import Faq from '../components/sections/Faq.astro';
+import Cta from '../components/sections/Cta.astro';
+import Footer from '../components/sections/Footer.astro';
+
+export async function getStaticPaths() {
+  return loadPages().map((page) => ({
+    // slug "index" renders at the site root
+    params: { slug: page.slug === 'index' ? undefined : page.slug },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+
+const registry: Record<string, any> = {
+  nav: Nav,
+  hero: Hero,
+  features: Features,
+  steps: Steps,
+  stats: Stats,
+  pricing: Pricing,
+  testimonials: Testimonials,
+  faq: Faq,
+  cta: Cta,
+  footer: Footer,
+};
+
+for (const section of page.sections) {
+  if (!registry[section.type]) {
+    throw new Error(
+      `Unknown section type "${section.type}" in page "${page.slug}". Known types: ${Object.keys(registry).join(', ')}`
+    );
+  }
+}
+---
+
+<Base page={page}>
+  {
+    page.sections.map((section) => {
+      const Component = registry[section.type];
+      return <Component section={section} brand={page.brand} />;
+    })
+  }
+</Base>
